@@ -1,4 +1,4 @@
-# Qualia Blob
+# LAB Square
 
 A 4-inch tabletop display for the LAB animated blob. The 92 × 92 × 14 mm printed case holds an Adafruit Qualia ESP32-S3 (PID 5800) and a 720 × 720 non-touch RGB display (PID 5795). USB-C, two pill-shaped buttons, and a recessed Reset sit along one edge.
 
